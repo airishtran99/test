@@ -1,6 +1,6 @@
-# Cô Lan Anh – English Corner 🌟
+# Cô Tâm – English Corner 🌟
 
-Website giới thiệu và đăng ký học thử cho lớp tiếng Anh của cô Lan Anh.
+Website giới thiệu và đăng ký học thử cho lớp tiếng Anh của cô Tâm.
 Stack: **Next.js 15 (App Router) + TypeScript + Tailwind CSS v4**. Không dùng thư viện UI hay animation nặng.
 
 ## 1. Chạy trên máy

@@ -4,15 +4,15 @@
  */
 export const site = {
   brand: "English Corner",
-  teacher: "Cô Lan Anh",
-  fullName: "Cô Lan Anh - English Corner",
+  teacher: "Cô Tâm",
+  fullName: "Cô Tâm - English Corner",
   url: "https://example.com", // TODO: domain thật (dùng cho SEO / Open Graph)
   description:
-    "Lớp tiếng Anh của cô Lan Anh: tiếng Anh vui cho trẻ tiểu học, lấy gốc cho học sinh, giao tiếp cho người đi làm. Lớp nhỏ, học thử miễn phí.",
+    "Lớp tiếng Anh của cô Tâm: tiếng Anh vui cho trẻ tiểu học, lấy gốc cho học sinh, giao tiếp cho người đi làm. Lớp nhỏ, học thử miễn phí.",
 
   /** Ảnh cô giáo: đặt file vào /public/images rồi đổi đường dẫn. */
   teacherPhoto: "/images/teacher.svg",
-  teacherPhotoAlt: "Cô Lan Anh đang cầm sách và mỉm cười",
+  teacherPhotoAlt: "Cô Tâm đang cầm sách và mỉm cười",
 
   contact: {
     phone: "0901 234 567",

@@ -24,8 +24,8 @@ export const hero = {
   titleHighlight: { vi: "vui như chơi", en: "feels like play" },
   titleEnd: { vi: ", tiến bộ thấy rõ từng tuần!", en: ", with progress you can see every week!" },
   description: {
-    vi: "Cô Lan Anh đồng hành cùng bé tiểu học, các bạn mất gốc và người đi làm — học qua trò chơi, bài hát và tình huống thật, để ai cũng tự tin mở lời.",
-    en: "Teacher Lan Anh guides young learners, students starting from scratch and busy professionals — through games, songs and real-life situations, so everyone speaks up with confidence.",
+    vi: "Cô Tâm đồng hành cùng bé tiểu học, các bạn mất gốc và người đi làm — học qua trò chơi, bài hát và tình huống thật, để ai cũng tự tin mở lời.",
+    en: "Teacher Tâm guides young learners, students starting from scratch and busy professionals — through games, songs and real-life situations, so everyone speaks up with confidence.",
   },
   ctaPrimary: { vi: "Học thử miễn phí", en: "Free trial class" },
   ctaSecondary: { vi: "Xem lộ trình", en: "See learning paths" },
@@ -41,7 +41,7 @@ export const hero = {
 };
 
 export const about = {
-  eyebrow: { vi: "Về cô Lan Anh", en: "Meet Teacher Lan Anh" },
+  eyebrow: { vi: "Về cô Tâm", en: "Meet Teacher Tâm" },
   title: {
     vi: "Một người bạn đồng hành, không chỉ là người chấm điểm",
     en: "A learning buddy, not just a grader",
