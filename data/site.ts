@@ -1,0 +1,33 @@
+/**
+ * THÔNG TIN CHUNG — sửa tên thương hiệu, liên hệ, mạng xã hội tại đây.
+ * ⚠️ Các giá trị dưới đây là DỮ LIỆU MẪU, cần thay bằng thông tin thật.
+ */
+export const site = {
+  brand: "English Corner",
+  teacher: "Cô Lan Anh",
+  fullName: "Cô Lan Anh - English Corner",
+  url: "https://example.com", // TODO: domain thật (dùng cho SEO / Open Graph)
+  description:
+    "Lớp tiếng Anh của cô Lan Anh: tiếng Anh vui cho trẻ tiểu học, lấy gốc cho học sinh, giao tiếp cho người đi làm. Lớp nhỏ, học thử miễn phí.",
+
+  /** Ảnh cô giáo: đặt file vào /public/images rồi đổi đường dẫn. */
+  teacherPhoto: "/images/teacher.svg",
+  teacherPhotoAlt: "Cô Lan Anh đang cầm sách và mỉm cười",
+
+  contact: {
+    phone: "0901 234 567",
+    phoneHref: "tel:+84901234567",
+    email: "lienhe@example.com",
+    address: "123 Đường Hoa Sữa, Phường 7, Quận 3, TP. Hồ Chí Minh",
+    hours: "Thứ 2 – Chủ nhật · 8:00 – 21:00",
+  },
+
+  socials: [
+    { name: "Zalo", href: "https://zalo.me/0901234567", icon: "zalo" },
+    { name: "Facebook", href: "https://facebook.com/", icon: "facebook" },
+    { name: "TikTok", href: "https://tiktok.com/", icon: "tiktok" },
+    { name: "YouTube", href: "https://youtube.com/", icon: "youtube" },
+  ] as const,
+};
+
+export type SocialIcon = (typeof site.socials)[number]["icon"];
