@@ -80,6 +80,12 @@ Form kiểm tra: họ tên, số điện thoại Việt Nam, email (nếu có), 
 Dữ liệu gửi tới `app/api/trial/route.ts` — **hiện mới chỉ in ra terminal**, chưa lưu ở đâu.
 Cần kết nối một trong các cách: gửi email (Resend, Nodemailer), ghi Google Sheets, CRM, Zalo OA hoặc Telegram bot.
 
+Trên GitHub Pages (web tĩnh) API không chạy, nên form chỉ báo "chưa nhận đăng ký".
+
+### Đưa web lên GitHub Pages
+Mỗi lần push lên `main`, GitHub tự build và cập nhật https://airishtran99.github.io/test/ (xem `.github/workflows/pages.yml`).
+Khi đã thay hết dữ liệu mẫu, đổi `preview: false` trong `data/site.ts` để bỏ dải thông báo và hiện lại mục cảm nhận.
+
 ## 6. Việc cần làm trước khi đưa lên mạng
 
 - [ ] Thay ảnh minh họa `public/images/teacher.svg` bằng ảnh thật

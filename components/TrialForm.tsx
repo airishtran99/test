@@ -14,7 +14,10 @@ import { HeartSticker, StarSticker } from "./Stickers";
 const SLOTS = ["Sáng", "Chiều", "Tối", "Cuối tuần"];
 const FIELD_ORDER: (keyof TrialInput)[] = ["name", "phone", "email", "audience", "course", "note"];
 
-type Status = "idle" | "submitting" | "success" | "error";
+type Status = "idle" | "submitting" | "success" | "error" | "unavailable";
+
+/** Bản web tĩnh (GitHub Pages) không có API nhận form → báo thật, không gửi dữ liệu đi. */
+const IS_STATIC = process.env.NEXT_PUBLIC_STATIC_SITE === "true";
 
 function ErrorText({ id, msg }: { id: string; msg?: string }) {
   if (!msg) return null;
@@ -64,6 +67,11 @@ export function TrialForm() {
     const firstInvalid = FIELD_ORDER.find((k) => errs[k]);
     if (firstInvalid) {
       document.getElementById(`trial-${firstInvalid}`)?.focus();
+      return;
+    }
+
+    if (IS_STATIC) {
+      setStatus("unavailable");
       return;
     }
 
@@ -268,6 +276,12 @@ export function TrialForm() {
                     />
                   </label>
                 </div>
+
+                {status === "unavailable" && (
+                  <p role="alert" className="rounded-2xl border-2 border-peach-700 bg-peach-100 p-4 font-bold text-peach-700 sm:col-span-2">
+                    Đây là bản xem trước nên form chưa nhận đăng ký. Thông tin bạn nhập chưa được gửi đi.
+                  </p>
+                )}
 
                 {status === "error" && (
                   <p role="alert" className="rounded-2xl border-2 border-peach-700 bg-peach-100 p-4 font-bold text-peach-700 sm:col-span-2">

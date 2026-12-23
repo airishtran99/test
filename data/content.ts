@@ -5,12 +5,14 @@
 import type { Bi } from "@/lib/i18n";
 import type { IconName } from "@/components/Icon";
 import type { Tone } from "@/lib/tones";
+import { site } from "./site";
 
 export const nav: { href: string; label: Bi }[] = [
   { href: "#about", label: { vi: "Về cô", en: "About" } },
   { href: "#courses", label: { vi: "Khóa học", en: "Courses" } },
   { href: "#try", label: { vi: "Thử ngay", en: "Try it" } },
-  { href: "#reviews", label: { vi: "Cảm nhận", en: "Reviews" } },
+  // Mục cảm nhận ẩn khi web còn dùng dữ liệu mẫu
+  ...(site.preview ? [] : [{ href: "#reviews", label: { vi: "Cảm nhận", en: "Reviews" } }]),
   { href: "#faq", label: { vi: "Hỏi đáp", en: "FAQ" } },
 ];
 

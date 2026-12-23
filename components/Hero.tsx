@@ -62,7 +62,7 @@ export function Hero() {
         <div className="relative mx-auto w-full max-w-md lg:max-w-none">
           <div className="relative aspect-[4/4.4] w-full overflow-hidden rounded-[45%_55%_48%_52%/52%_45%_55%_48%] border-[3px] border-ink bg-butter-200 shadow-pop-lg">
             <Image
-              src={site.teacherPhoto}
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${site.teacherPhoto}`}
               alt={site.teacherPhotoAlt}
               fill
               priority
@@ -77,12 +77,14 @@ export function Hero() {
           <SparkleSticker className="absolute -bottom-2 left-1/3 w-10 animate-float-slow" />
           <BubbleSticker className="absolute top-6 right-2 w-20 animate-float sm:w-24" text="Hello!" />
 
-          <div className="absolute bottom-8 -left-2 animate-float-slow rounded-2xl border-2 border-ink bg-ivory px-4 py-3 shadow-pop sm:-left-8">
-            <StarRating value={5} />
-            <p className="mt-1 text-sm font-extrabold">
-              4.9/5 · <T t={hero.floatCards.rating} />
-            </p>
-          </div>
+          {!site.preview && (
+            <div className="absolute bottom-8 -left-2 animate-float-slow rounded-2xl border-2 border-ink bg-ivory px-4 py-3 shadow-pop sm:-left-8">
+              <StarRating value={5} />
+              <p className="mt-1 text-sm font-extrabold">
+                4.9/5 · <T t={hero.floatCards.rating} />
+              </p>
+            </div>
+          )}
           <div className="absolute -right-1 bottom-24 hidden rounded-2xl border-2 border-ink bg-mint-200 px-4 py-2 text-sm font-extrabold shadow-pop sm:block">
             🎤 <T t={hero.floatCards.speak} />
           </div>

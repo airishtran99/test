@@ -22,6 +22,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: `${site.fullName} | Học tiếng Anh vui, tiến bộ thật`,
   description: site.description,
+  ...(site.preview && { robots: { index: false, follow: false } }),
   openGraph: {
     title: site.fullName,
     description: site.description,

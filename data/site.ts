@@ -3,10 +3,16 @@
  * ⚠️ Các giá trị dưới đây là DỮ LIỆU MẪU, cần thay bằng thông tin thật.
  */
 export const site = {
+  /**
+   * true = web còn dùng dữ liệu mẫu: hiện dải "Bản xem trước", ẩn cảm nhận & điểm đánh giá mẫu,
+   * không cho Google lập chỉ mục. Đổi thành false khi đã thay toàn bộ bằng thông tin thật.
+   */
+  preview: true as boolean,
+
   brand: "English Corner",
   teacher: "Cô Tâm",
   fullName: "Cô Tâm - English Corner",
-  url: "https://example.com", // TODO: domain thật (dùng cho SEO / Open Graph)
+  url: "https://airishtran99.github.io/test/", // đổi khi có domain riêng (dùng cho SEO / Open Graph)
   description:
     "Lớp tiếng Anh của cô Tâm: tiếng Anh vui cho trẻ tiểu học, lấy gốc cho học sinh, giao tiếp cho người đi làm. Lớp nhỏ, học thử miễn phí.",
 
