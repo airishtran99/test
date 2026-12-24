@@ -20,6 +20,14 @@ export const site = {
   teacherPhoto: "/images/teacher.svg",
   teacherPhotoAlt: "Cô Tâm đang cầm sách và mỉm cười",
 
+  /** Video lưu trên Cloudflare R2 (bucket công khai english-corner-media). Để src: "" nếu muốn ẩn mục video. */
+  demoVideo: {
+    src: "https://pub-b181601133bc412fb3634b28c21bf0fd.r2.dev/website-demo.mp4",
+    poster: "https://pub-b181601133bc412fb3634b28c21bf0fd.r2.dev/website-demo-poster.jpg",
+    width: 2560,
+    height: 1528,
+  },
+
   contact: {
     phone: "0901 234 567",
     phoneHref: "tel:+84901234567",

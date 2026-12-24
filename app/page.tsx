@@ -8,6 +8,7 @@ import { PreviewBanner } from "@/components/PreviewBanner";
 import { Testimonials } from "@/components/Testimonials";
 import { TrialForm } from "@/components/TrialForm";
 import { TryEnglish } from "@/components/TryEnglish";
+import { VideoDemo } from "@/components/VideoDemo";
 import { site } from "@/data/site";
 
 export default function HomePage() {
@@ -20,6 +21,7 @@ export default function HomePage() {
         <About />
         <Courses />
         <TryEnglish />
+        <VideoDemo />
         {!site.preview && <Testimonials />}
         <FAQ />
         <TrialForm />

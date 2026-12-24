@@ -132,6 +132,14 @@ export const headings = {
       en: "Flip flashcards, listen to the pronunciation and read the teacher's tips.",
     },
   },
+  video: {
+    eyebrow: { vi: "Hậu trường", en: "Behind the scenes" },
+    title: { vi: "Website này được làm ra thế nào?", en: "How is this website made?" },
+    desc: {
+      vi: "Video 40 giây quay màn hình lúc website đang được xây dựng cùng trợ lý AI (không có tiếng).",
+      en: "A 40-second screen recording of the website being built with an AI assistant (no sound).",
+    },
+  },
   reviews: {
     eyebrow: { vi: "Học viên & phụ huynh nói gì", en: "What learners & parents say" },
     title: { vi: "Những nụ cười sau mỗi buổi học", en: "Smiles after every lesson" },
