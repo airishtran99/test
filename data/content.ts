@@ -114,6 +114,49 @@ export const method = {
   ] as { icon: IconName; tone: Tone; title: Bi; desc: Bi }[],
 };
 
+/** Các cảnh trong video: `at` = giây bắt đầu. Đổi video thì sửa lại các mốc này. */
+export const videoChapters: { at: number; tone: Tone; title: Bi; note: Bi }[] = [
+  {
+    at: 0,
+    tone: "mint",
+    title: { vi: "Soát lại thay đổi", en: "Review the changes" },
+    note: { vi: "Đầu tiên, xem mỗi lần sửa đã thay đổi những gì.", en: "First, let's see what each edit changed." },
+  },
+  {
+    at: 6,
+    tone: "butter",
+    title: { vi: "Kiểm tra bản đăng", en: "Check the release" },
+    note: { vi: "Bản mới đã lên mạng chưa? Còn việc nào chưa xong không?", en: "Is the new version live? Anything left to do?" },
+  },
+  {
+    at: 15,
+    tone: "peach",
+    title: { vi: "Gõ cửa website", en: "Knock on the door" },
+    note: { vi: "Cốc cốc! Thử xem website có mở được không nè.", en: "Knock knock! Let's see if the website opens." },
+  },
+  {
+    at: 23,
+    tone: "lilac",
+    title: { vi: "Hoàn thành!", en: "All done!" },
+    note: { vi: "Xong rồi! Bạn đang xem chính website đó đấy.", en: "Done! You're looking at that very website now." },
+  },
+];
+
+export const videoText = {
+  cover: { vi: "Bấm để xem", en: "Tap to watch" },
+  intro: { vi: "Bật TV lên, mình dẫn bạn đi xem hậu trường nhé!", en: "Turn on the TV and I'll show you around!" },
+  play: { vi: "Phát video", en: "Play video" },
+  pause: { vi: "Tạm dừng", en: "Pause" },
+  loading: { vi: "Đang tải video", en: "Loading video" },
+  speed: { vi: "Tốc độ phát", en: "Playback speed" },
+  full: { vi: "Toàn màn hình", en: "Full screen" },
+  exitFull: { vi: "Thoát toàn màn hình", en: "Exit full screen" },
+  endTitle: { vi: "Hết phim rồi!", en: "That's a wrap!" },
+  replay: { vi: "Xem lại", en: "Watch again" },
+  error: { vi: "Ôi, video chưa tải được.", en: "Oops, the video didn't load." },
+  retry: { vi: "Thử lại", en: "Try again" },
+};
+
 /** Tiêu đề các mục còn lại */
 export const headings = {
   courses: {
